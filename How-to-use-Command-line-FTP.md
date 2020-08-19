@@ -1,0 +1,1 @@
+```lftp -u admin,admin -e "cd /flash;put mtt;chmod -v +x mtt;exit" 192.168.0.223
