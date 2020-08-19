@@ -109,7 +109,7 @@ def useGPS     <on/off>   ; <on> useGPS==on/off
 
 ### Device name 설정
 ```
-# def name DEVICE_NAME
+# def name Eddy
 ```
 
 ### WAN IP 설정
