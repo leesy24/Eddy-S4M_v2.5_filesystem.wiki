@@ -1,4 +1,4 @@
-### def command
+### def 명령 설명
 ```
 # def
 ---<View Command>---------------------------------------------------------
@@ -115,4 +115,9 @@ def useGPS     <on/off>   ; <on> useGPS==on/off
 ### WAN IP 설정
 ```
 # def ip 192.168.0.223
+```
+
+### 설정 저장
+```
+# def save
 ```
